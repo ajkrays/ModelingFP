@@ -1,9 +1,11 @@
 # Do Nutrition Labels Show the Right Information?
 
+**Authors:** Andrew Kozlevcar, Naman Patel, Asif Mohammadi, Ryan Fryer, Theodore (TJ) Smith, Tamiru Workneh
+
 DS 6021 final project. We use NHANES 2017–2018 to test whether the 13 nutrients on the FDA Nutrition Facts label are the right 13 for predicting a health outcome (waist-to-height ratio), and whether a more accessible or a more informative label of the same size does better.
 
 - Project updates: https://docs.google.com/document/d/1-J-k8PDvO7hYxooZr8Si403sg_9ENZJX7bt5ec4qVgc/edit?tab=t.0
-- Slides: https://docs.google.com/presentation/d/1P6fpK7wTi9Rtvl9S8S-zK26FOtCJvF5Lr7d4W4ak5rA/edit?usp=sharing
+- Slides:[ https://docs.google.com/presentation/d/1P6fpK7wTi9Rtvl9S8S-zK26FOtCJvF5Lr7d4W4ak5rA/edit?usp=sharing](https://docs.google.com/presentation/d/1ICV5Out0xENnHh3UpBSNHuSarOPKzSh_/edit?slide=id.p12#slide=id.p12)
 
 ## Repository layout
 
@@ -18,9 +20,11 @@ ModelingFP/
 │   ├── 01_cleaning_combining.ipynb
 │   ├── 02_eda.ipynb
 │   └── 03_modeling.ipynb
-├── features.py             feature lists (pool, FDA label, heuristic) and derived features
-├── environment.yml         conda environment
-└── AI_Use_Log.md
+├── features.py                    feature lists (pool, FDA label, heuristic) and derived features
+├── environment.yml                conda environment
+├── RethinkingNutritionLabel.pdf   final presentation slides
+├── Dashboard.md                   links to the interactive dashboard and its repo
+└── AI_Use_Log.md                  record of AI assistance
 ```
 
 ## Getting the data
